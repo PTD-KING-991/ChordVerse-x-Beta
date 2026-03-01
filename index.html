@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ChordVerse – Home</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- styles -->
+  <link rel="stylesheet" href="stylesofhome.css">
+
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <div class="logo">ChordVerse</div>
+      <div class="toggle" onclick="toggleTheme()">🌙</div>
+    </header>
+
+    <div class="main-wrapper">
+      <div class="sidebar">
+
+
+
+
+
+
+
+
+
+
+      <!-- Songs List -->
+        <h3>📋 Top Songs</h3>
+
+
+        <div class="songs-bar">
+          <a href="wehi wetila.html">Wehi Wetila</a>
+          <a href="#">Dawasaka Aye Api</a>
+          <a href="#">Hitha Bendi Snehawanthi</a>
+          <a href="raja pelapathaka.html">Raja Pelapathaka</a>
+        </div>
+      </div>
+
+
+
+
+
+
+
+
+
+      
+
+
+
+
+
+      <div class="content">
+        <div class="search-box">
+          <h1>Find Your Song</h1>
+          <p>Clean guitar chords · So simple · No distractions</p>
+          <input type="text" placeholder="Search song or artist..." />
+        </div>
+
+
+
+
+
+
+      <!-- Trending Song List -->
+        <section>
+          <h2>🔥 Trending Songs</h2>
+
+
+          <div class="grid">
+            <div class="card">Wahi Watila</div>
+            <div class="card">Dese Durin</div>
+            <div class="card">Sansare</div>
+            <div class="card">Dawasaka Aye Api Hamuwela</div>
+          </div>
+        </section>
+
+
+
+
+
+
+
+
+
+        <section>
+          <h2>Browse Songs</h2>
+          <div class="az-nav">
+            <span>A</span><span>B</span><span>C</span><span>D</span><span>E</span>
+            <span>F</span><span>G</span><span>H</span><span>I</span><span>J</span>
+            <span>K</span><span>L</span><span>M</span><span>N</span><span>O</span>
+            <span>P</span><span>Q</span><span>R</span><span>S</span><span>T</span>
+            <span>U</span><span>V</span><span>W</span><span>X</span><span>Y</span><span>Z</span>
+          </div>
+
+            <br><br
+
+            >
+           <h2>Browse Songs</h2>
+           <p>Don't see your favorite song? Request it and we'll add it to our collection!</p>
+           <button class="request-button">Request a Song</button>
+
+
+
+
+
+        </section>
+      </div>
+    </div>
+
+
+
+    <footer>
+      🎸 Built for guitarists · by pxs tm 2026
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('light');
+      document.querySelector('.toggle').textContent =
+        document.body.classList.contains('light') ? '☀️' : '🌙';
+    }
+  </script>
+</body>
+</html>
